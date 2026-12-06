@@ -484,3 +484,7 @@ Bu depo; mesleki kimliğini kod işçiliğinden ve prompt ameleliğinden kurtar�
 ---
 
 > *"Elinizdeki en güçlü hesaplama aracının önünde hamallık yapmayı bırakın; ona ne yapması gerektiğini dikte eden irade olun."*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
